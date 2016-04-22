@@ -17,7 +17,7 @@ The casts allowed are：
     +    `(unset)` --- `NULL` (PHP 5)
     +    `(binary)/b` --- `binary` (PHP 5.2.1)
 
-    **注意：在类型转换括号内允许有空格和制表符；`(binary)转换和`b`前缀转换支持为 PHP 5.2.1 新增。`**
+    **注意：在类型转换括号内允许有空格和制表符；`(binary)`转换和`b`前缀转换支持为 PHP 5.2.1 新增。**
     ```
 $foo = (int)$bar;
 $foo = ( integer )$bar;
